@@ -1,0 +1,67 @@
+.dautrang img{
+    max-width: 100%;
+    height: auto;
+}
+.hang1 img{
+    transition: 2s;
+}
+.hang1 img:hover{
+    transform: scale(1.15);
+}
+.hang1{
+    display: flex;
+    justify-content: space-between;
+}
+.cot1{
+    height: auto;
+}
+.cot2{
+    height: auto;
+}
+.cot3{
+    height: auto;
+}
+.dautrang1{
+    height: auto;
+}
+.dautrang2{
+    height: auto;
+}
+.hang4{
+    display: flex;
+    justify-content: space-between;
+}
+.c1{
+    height: auto;
+}
+.c2{
+    height: auto;
+}
+.c3{
+    height: auto;
+}
+.c4{
+    height: auto;
+}
+.hang5{
+    display: flex;
+    justify-content: space-between;
+}
+.hang6{
+    display: flex;
+    justify-content: space-between;
+
+}
+.r1{
+    height: auto;
+}
+.r2{
+    height: auto;
+}
+.r3{
+    height: auto;
+}
+.hang7{
+    display: flex;
+    justify-content: space-between;
+}
