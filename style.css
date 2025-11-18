@@ -33,15 +33,23 @@
 }
 .c1{
     height: auto;
+    padding: 5px;
+    margin: 5px;
 }
 .c2{
     height: auto;
+    padding: 5px;
+    margin: 5px;
 }
 .c3{
     height: auto;
+    padding: 5px;
+    margin: 5px;
 }
 .c4{
     height: auto;
+    padding: 5px;
+    margin: 5px;
 }
 .hang5{
     display: flex;
@@ -50,18 +58,25 @@
 .hang6{
     display: flex;
     justify-content: space-between;
-
 }
 .r1{
     height: auto;
+    padding: 10px;
+    margin: 10px;
 }
 .r2{
     height: auto;
+    padding: 10px;
+    margin: 10px;
 }
 .r3{
     height: auto;
+    padding: 10px;
+    margin: 10px;
 }
 .hang7{
     display: flex;
     justify-content: space-between;
+    padding: 10px;
+    margin: 10px;
 }
